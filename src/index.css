@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #1a1a2e;
+}
+
+.app-layout {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  background: #16213e;
+  border-bottom: 1px solid #0f3460;
+  z-index: 10;
+}
+
+.app-header .title {
+  color: #e0c097;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.app-body {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+}
+
+.viewport-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.viewport-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.side-panel {
+  width: 260px;
+  flex-shrink: 0;
+  background: #16213e;
+  border-left: 1px solid #0f3460;
+  padding: 12px;
+  overflow-y: auto;
+  color: #c4c4c4;
+  z-index: 10;
+}
+
+.side-panel h3 {
+  color: #e0c097;
+  font-size: 13px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.minimap-placeholder {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #0f3460;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4a6fa5;
+  font-size: 12px;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.stats-row .label {
+  color: #8899aa;
+}
+
+.stats-row .value {
+  color: #e0c097;
+  font-family: monospace;
+}
+
+/* ─── Selection card ──────────────────────────────────── */
+.selection-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 0;
+  color: #4a6fa5;
+  font-size: 12px;
+}
+
+.selection-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 170, 0, 0.25);
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.selection-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.selection-name {
+  color: #ffcc44;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.selection-details .stats-row {
+  border-bottom-color: rgba(255, 255, 255, 0.03);
+}
